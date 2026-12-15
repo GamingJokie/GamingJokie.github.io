@@ -46,3 +46,13 @@ body {
 hr {
     color: black;
 }
+.premierRank {
+    background-color:rgb(36, 46, 61);
+    color:rgb(117, 180, 254);
+    padding:3px;
+    padding-left:7px;
+    padding-right:7px;
+    border-radius: 7px;
+    border-style: solid;
+    border-color: rgb(117, 180, 254);
+}
